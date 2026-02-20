@@ -4,6 +4,8 @@ import type { Food } from "../interfaces/Food.ts";
 
 
 const Card = styled.div`
+    width: 100%;
+    max-width: 700px;
     padding: 16px;
     display: flex;
     margin: 12px 0;
@@ -13,6 +15,7 @@ const Card = styled.div`
 
 const Img = styled.img`
   width: 100%;
+    height: auto;
   border-radius: 10px;
   display: block;
 `;

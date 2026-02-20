@@ -4,7 +4,7 @@ import FoodPreview from "./FoodPreview.tsx";
 
 const AllFoodsDiv = styled.div`
     display: flex;
-    flex-flow: row wrap;
+    flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: #FFF8E1;
     padding: 20px;
